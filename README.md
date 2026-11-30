@@ -18,18 +18,6 @@ Earlier versions have been retained to document the iterative design process, fu
 
 For the latest demonstration, please refer to Version 4.
 
-## Supported Financial Use Cases
-
-The interface has been designed with five primary financial use cases in consideration:
-
-| Use Case | Intended Functionality |
-|---|---|
-| Financial Fact Retrieval | Access specific financial metrics from corporate disclosures. |
-| Historical Comparison | Compare financial performance across reporting periods. |
-| Financial Performance Analysis | Explore the underlying drivers of financial outcomes. |
-| Financial Ratio Analysis | Calculate and interpret relationships between financial metrics. |
-| Business Risk Assessment | Explore qualitative disclosures and corporate risk factors. |
-
 ## Key UI Features
 
 - Conversational chatbot interface for financial queries.
